@@ -1,0 +1,9 @@
+apiVersion: v2
+name: book-crud-app
+description: A Helm chart for the Book CRUD Spring Boot application
+type: application
+version: 0.1.0
+appVersion: "0.0.1-SNAPSHOT"
+maintainers:
+  - name: Your Name
+    email: your-email@example.com
